@@ -25,7 +25,7 @@ onUnmounted(() => {
     <nav class="navbar" :class="{ scrolled: isScrolled }">
         <div class="container nav-container">
             <a href="#" class="logo">
-                <span class="logo-icon"><i class="fa-solid fa-lion"></i></span>
+                <img src="/logo.png" alt="Anbessa Tech Logo" class="logo-img" />
                 Anbessa<span class="highlight">Tech</span>
             </a>
             <ul class="nav-links" :class="{ active: isMenuOpen }">
@@ -75,8 +75,9 @@ onUnmounted(() => {
     gap: 10px;
 }
 
-.logo-icon {
-    color: var(--secondary-color);
+.logo-img {
+    height: 40px; 
+    width: auto;
 }
 
 .nav-links {

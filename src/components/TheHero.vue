@@ -3,7 +3,7 @@
         <div class="hero-bg-overlay"></div>
         <div class="container hero-content">
             <div class="hero-text">
-                <div class="badge">🚀 Elevating Businesses</div>
+                <div class="badge">🦁 Powering Your Digital Kingdom</div>
                 <h1>Software Solutions That <span class="gradient-text">Empower Growth</span></h1>
                 <p class="lead">
                     We don't just write code; we engineer reliability. From robust ERP systems to seamless e-commerce platforms, Anbessa Tech Solutions is your trusted partner in digital transformation.

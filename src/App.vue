@@ -1,71 +1,13 @@
 <script setup>
+import { RouterView } from 'vue-router';
 import TheNavbar from './components/TheNavbar.vue';
-import TheHero from './components/TheHero.vue';
-import OurServices from './components/section/OurServices.vue';
-import FeaturedProjects from './components/section/FeaturedProjects.vue';
 import TheFooter from './components/TheFooter.vue';
-
-// Trust/About section is simple enough to be inline or separate, 
-// for now let's keep the About/Trust section inline or make a small component if complex.
-// The original plan had "Why Choose Us" in HTML. I'll add it here or make a simple component.
-// Let's make it inline for simplicity as it's static content.
 </script>
 
 <template>
   <TheNavbar />
   
-  <main>
-    <TheHero />
-
-    <!-- Trust/Why Us Section -->
-    <section id="about" class="section-padding trust-section">
-        <div class="container">
-            <div class="section-header text-center">
-                <h2>Why Leading Businesses Trust <span class="highlight">Anbessa</span></h2>
-                <p>We deliver more than software; we deliver peace of mind.</p>
-            </div>
-            <div class="features-grid">
-                <div class="feature-card">
-                    <div class="icon-box"><i class="fa-solid fa-brain"></i></div>
-                    <h3>Expertise</h3>
-                    <p>Our team consists of industry veterans specializing in complex ERP and custom software architectures.</p>
-                </div>
-                <div class="feature-card">
-                    <div class="icon-box"><i class="fa-solid fa-handshake"></i></div>
-                    <h3>Partnership</h3>
-                    <p>We work alongside you. Your success is our metric for performance. We are in it for the long haul.</p>
-                </div>
-                <div class="feature-card">
-                    <div class="icon-box"><i class="fa-solid fa-rocket"></i></div>
-                    <h3>Innovation</h3>
-                    <p>Leveraging the latest tech stacks to ensure your solution is future-proof and competitive.</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <OurServices />
-    <FeaturedProjects />
-    
-    <!-- Testimonials Section -->
-    <section class="section-padding bg-darker">
-        <div class="container text-center">
-            <div class="section-header">
-                <h2>Client <span class="gradient-text">Testimonials</span></h2>
-            </div>
-            <div class="testimonial-slider">
-                <div class="testimonial-card">
-                    <div class="stars">★★★★★</div>
-                    <p>"Anbessa Tech transformed how we handle our inventory. Their ERP solution is intuitive and powerful. Highly recommended!"</p>
-                    <div class="client-info">
-                        <h4>Abebe K.</h4>
-                        <span>CEO, Major Retailer</span>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-  </main>
+  <RouterView />
 
   <TheFooter />
 </template>

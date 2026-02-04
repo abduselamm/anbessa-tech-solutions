@@ -29,11 +29,11 @@ onUnmounted(() => {
                 Anbessa<span class="highlight">Tech</span>
             </a>
             <ul class="nav-links" :class="{ active: isMenuOpen }">
-                <li><a href="#home" @click="isMenuOpen = false">Home</a></li>
-                <li><a href="#about" @click="isMenuOpen = false">Why Us</a></li>
-                <li><a href="#services" @click="isMenuOpen = false">Services</a></li>
+                <li><router-link to="/" @click="isMenuOpen = false">Home</router-link></li>
+                <li><router-link to="/about" @click="isMenuOpen = false">About</router-link></li>
+                <li><router-link to="/services" @click="isMenuOpen = false">Services</router-link></li>
                 <li><a href="#projects" @click="isMenuOpen = false">Portfolio</a></li>
-                <li><a href="#contact" class="btn-primary" @click="isMenuOpen = false">Get a Quote</a></li>
+                <li><router-link to="/contact" class="btn-primary" @click="isMenuOpen = false">Get a Quote</router-link></li>
             </ul>
             <div class="menu-toggle" @click="toggleMenu">
                 <i class="fa-solid fa-bars"></i>

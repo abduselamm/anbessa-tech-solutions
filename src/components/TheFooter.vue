@@ -21,13 +21,13 @@
             </div>
             <div class="footer-col">
                 <h4>Contact Us</h4>
-                <p><i class="fa-solid fa-envelope"></i> info@anbessatech.com</p>
-                <p><i class="fa-solid fa-phone"></i> +251 900 00 00 00</p>
+                <p><i class="fa-solid fa-envelope"></i> sales@anbessatechsolutions.com</p>
+                <p><i class="fa-solid fa-phone"></i> +251 925 96 20 96</p>
                 <p><i class="fa-solid fa-location-dot"></i> Addis Ababa, Ethiopia</p>
             </div>
         </div>
         <div class="footer-bottom">
-            <p>&copy; 2024 Anbessa Tech Solutions. All Rights Reserved.</p>
+            <p>&copy; 2026 Anbessa Tech Solutions. All Rights Reserved.</p>
         </div>
     </footer>
 </template>
